@@ -21,6 +21,13 @@ Un material e invocat in descrierea surselor de lumina sau a obiectelor geometri
 
 Radiance are o serie de shadere predefinite descrise [aici](http://radsite.lbl.gov/radiance/refer/ray.html#Materials)
 
+Sa luam ca exemplu materialul `plastic`
+
+    mod plastic id
+    0
+    0
+    5 red green blue spec rough
+
 ### Pipeline
 
 * 
