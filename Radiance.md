@@ -23,10 +23,10 @@
 
 * Sa luam ca exemplu materialul `plastic`
 
-    void plastic mat_name
+    ``void plastic mat_name
     0
     0
-    5 red green blue spec rough`
+    5 red green blue spec rough``
 
 * Variabelele pe care dorim sa le modificam sunt `mat_name` pentru a defini numele de referinta, `red green blue` pentru a defini culoarea `[0.0 - 1.0]` si `spec rough` pentru a seta specularitatea si asprimea (intervalele recomandate sunt `[0.0 - 0.1]` si `[0.0 -0.2]` )
 
