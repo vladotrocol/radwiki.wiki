@@ -21,21 +21,21 @@
 
 * Radiance are o serie de shadere predefinite descrise [aici](http://radsite.lbl.gov/radiance/refer/ray.html#Materials)
 
-* Sa luam ca exemplu materialul `plastic`
+Sa luam ca exemplu materialul `plastic`
 
-    ``void plastic mat_name
+    void plastic mat_name
     0
     0
-    5 red green blue spec rough``
+    5 red green blue spec rough
 
 * Variabelele pe care dorim sa le modificam sunt `mat_name` pentru a defini numele de referinta, `red green blue` pentru a defini culoarea `[0.0 - 1.0]` si `spec rough` pentru a seta specularitatea si asprimea (intervalele recomandate sunt `[0.0 - 0.1]` si `[0.0 -0.2]` )
 
-* Un material din plastic albastru inchis cu numele `plastic_albastru` ar arata asa:
+Un material din plastic albastru inchis cu numele `plastic_albastru` ar arata asa:
 
-    `void plastic plastic_albastru
+    void plastic plastic_albastru
     0
     0
-    5 .3 .3 .8 .05 .1`
+    5 .3 .3 .8 .05 .1
 
 ### 
 
