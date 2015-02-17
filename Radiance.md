@@ -44,7 +44,13 @@ Un material pentru o sursa de lumina ar arata asa:
     0
     3  100  100  100
 
-### 
+### Primitive
+
+* O lista completa cu toate primitivele se gaseste [aici](http://radsite.lbl.gov/radiance/refer/ray.html#Surfaces)
+
+### Sursele de lumina
+
+
 
 ### Pipeline
 
