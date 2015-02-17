@@ -48,6 +48,15 @@ Un material pentru o sursa de lumina ar arata asa:
 
 * O lista completa cu toate primitivele se gaseste [aici](http://radsite.lbl.gov/radiance/refer/ray.html#Surfaces)
 
+Cu o sintaxa asemanatoare cu cea a materialelor putem defini o sfera:
+
+     plastic_albastru sphere sfera_mea
+     0
+     0
+     4  .7  1.125  .625  .125
+
+* Putem defini materialul (`plastic_albastru`), numele obiectului (`sfera_mea`), coordonatele xyz ale centrului sferei (`.7 1.125 .625`) si raza (`.125`).
+
 ### Sursele de lumina
 
 
