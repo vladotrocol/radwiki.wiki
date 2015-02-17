@@ -2,40 +2,40 @@
 
 ### Descriere Generala
 
-Radiance e un raytracer gratuit si open-source care foloseste metoda _Backtracing_. Aceasta presupune setarea unui punct de referinta (aka viewpoint) de la care se reconstruieste drumul razelor catre sursele de lumina.
+* Radiance e un raytracer gratuit si open-source care foloseste metoda _Backtracing_. Aceasta presupune setarea unui punct de referinta (aka viewpoint) de la care se reconstruieste drumul razelor catre sursele de lumina.
 
-Inputul pentru Radiance presupune o lista de obiecte geometrice, materiale si surse de lumina.
+* Inputul pentru Radiance presupune o lista de obiecte geometrice, materiale si surse de lumina.
 
-Proprietatile acestora sunt descrise intr-un fisier scena.
+* Proprietatile acestora sunt descrise intr-un fisier scena.
 
-La randarea scenei finale e nevoie si de setarile camerei (pozitie, direction) impreuna cu o serie de setari optionale.
+* La randarea scenei finale e nevoie si de setarile camerei (pozitie, direction) impreuna cu o serie de setari optionale.
 
 ### Scena
 
-Scena este descrisa intr-un fisier de tip `.rad` .
-Aici sunt enumerate pe rand toate sursele de lumina, materialele si obiectele geometrice.
-Ordinea conteaza deoarece materialele trebuie definite inainte de a fi invocat.
-Un material e invocat in descrierea surselor de lumina sau a obiectelor geometrice.
+* Scena este descrisa intr-un fisier de tip `.rad` .
+* Aici sunt enumerate pe rand toate sursele de lumina, materialele si obiectele geometrice.
+* Ordinea conteaza deoarece materialele trebuie definite inainte de a fi invocat.
+* Un material e invocat in descrierea surselor de lumina sau a obiectelor geometrice.
 
 ### Materialele
 
-Radiance are o serie de shadere predefinite descrise [aici](http://radsite.lbl.gov/radiance/refer/ray.html#Materials)
+* Radiance are o serie de shadere predefinite descrise [aici](http://radsite.lbl.gov/radiance/refer/ray.html#Materials)
 
-Sa luam ca exemplu materialul `plastic`
+* Sa luam ca exemplu materialul `plastic`
 
-    void plastic mat_name
-    0
-    0
-    5 red green blue spec rough
+     void plastic mat_name
+     0
+     0
+     5 red green blue spec rough
 
-Variabelele pe care dorim sa le modificam sunt `mat_name` pentru a defini numele de referinta, `red green blue` pentru a defini culoarea [0.0 - 1.0] si `spec rough` pentru a seta specularitatea si asprimea (intervalele recomandate sunt [0.0 - 0.1] si [0.0 -0.2])
+* Variabelele pe care dorim sa le modificam sunt `mat_name` pentru a defini numele de referinta, `red green blue` pentru a defini culoarea `[0.0 - 1.0]` si `spec rough` pentru a seta specularitatea si asprimea (intervalele recomandate sunt `[0.0 - 0.1]` si `[0.0 -0.2]` )
 
-Un material din plastic albastru inchis cu numele `plastic_albastru` ar arata asa:
+* Un material din plastic albastru inchis cu numele `plastic_albastru` ar arata asa:
 
-    void plastic plastic_albastru
-    0
-    0
-    5 .3 .3 .8 .05 .1
+     void plastic plastic_albastru
+     0
+     0
+     5 .3 .3 .8 .05 .1
 
 ### 
 
