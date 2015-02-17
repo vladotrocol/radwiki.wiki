@@ -59,7 +59,16 @@ Cu o sintaxa asemanatoare cu cea a materialelor putem defini o sfera:
 
 ### Sursele de lumina
 
+* Pana acum am descoperit doar un tip de sursa de lumina, mai exact un obiect geometric ce radiaza lumina. Aceasta proprietate speciala a geometriei este data de tipul diferit de shader (in cazul nostru `light`):
 
+Un exemplu de sursa de lumina ar fi: 
+
+     bright sphere sursa_lumina
+     0
+     0
+     4  2  1  1.5  .125
+
+* `bright` este numele materialului 
 
 ### Pipeline
 
