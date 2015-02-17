@@ -37,6 +37,13 @@ Un material din plastic albastru inchis cu numele `plastic_albastru` ar arata as
     0
     5 .3 .3 .8 .05 .1
 
+Un material pentru o sursa de lumina ar arata asa:
+
+    void light bright
+    0
+    0
+    3  100  100  100
+
 ### 
 
 ### Pipeline
