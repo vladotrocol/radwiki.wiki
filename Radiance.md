@@ -68,8 +68,10 @@ Un exemplu de sursa de lumina ar fi:
      0
      4  2  1  1.5  .125
 
-* `bright` este numele materialului 
+* `bright` este numele materialului descris in sectiunea anterioara
 
-### Pipeline
+### Pipeline pentru `.rad` generat manual
+
+* Un exemplu de scena scrisa manual se gaseste [aici]()
 
 * 
