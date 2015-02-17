@@ -23,7 +23,7 @@
 
 * Sa luam ca exemplu materialul `plastic`
 
-    `void plastic mat_name
+    void plastic mat_name
     0
     0
     5 red green blue spec rough`
