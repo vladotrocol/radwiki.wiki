@@ -181,10 +181,11 @@ Un exemplu de sursa de lumina ar fi:
         * Pozitia a vertexului UV pentru textura
         * Descriere a fetelor
     * Mai multe informatii [aici](http://en.wikipedia.org/wiki/Wavefront_.obj_file)
+
 #### Modelul meu
 
 * Gasiti un exemplu de obj [aici](https://github.com/vladotrocol/radwiki/wiki/Example-OBJ)
-* Fisierul `.mtl` corespunzator [aici](https://github.com/vladotrocol/radwiki/wiki/Example-OBJ)
+* Fisierul `.mtl` corespunzator [aici](https://github.com/vladotrocol/radwiki/wiki/Example-mtl-file)
 
 #### Generare de date meta pentru `.obj`
 #### Convertirea in `.rad`
