@@ -12,7 +12,7 @@
     * [Materiale](https://github.com/vladotrocol/radwiki/wiki/Radiance#materiale)
     * [Primitive](https://github.com/vladotrocol/radwiki/wiki/Radiance#primitive)
     * [Surse de lumina](https://github.com/vladotrocol/radwiki/wiki/Radiance#surse-de-lumina)
-* [Pipeline pentru rad general manual](https://github.com/vladotrocol/radwiki/wiki/Radiance#pipeline-pentru-rad-generat-manual)
+* [Pipeline pentru .rad generat manual](https://github.com/vladotrocol/radwiki/wiki/Radiance#pipeline-pentru-rad-generat-manual)
     * [Scena mea](https://github.com/vladotrocol/radwiki/wiki/Radiance#scena-mea)
     * [Octree](https://github.com/vladotrocol/radwiki/wiki/Radiance#octree)
     * [Preview](https://github.com/vladotrocol/radwiki/wiki/Radiance#preview)
@@ -20,6 +20,7 @@
     * [Randare](https://github.com/vladotrocol/radwiki/wiki/Radiance#randare)
     * [Conversie imagini](https://github.com/vladotrocol/radwiki/wiki/Radiance#conversie-imagini)
 * [Import .obj](https://github.com/vladotrocol/radwiki/wiki/Radiance#import-obj)
+    * [Structura .obj](https://github.com/vladotrocol/radwiki/wiki/Radiance#structura-obj)
 
 
 ### Rezumat
