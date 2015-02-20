@@ -2,9 +2,10 @@
 
 * [Descriere Generala](https://github.com/vladotrocol/radwiki/wiki/Radiance#descriere-generala)
 * [Scena](https://github.com/vladotrocol/radwiki/wiki/Radiance#scena)
-* [Materiale](https://github.com/vladotrocol/radwiki/wiki/Radiance#materiale)
-* [Primitive](https://github.com/vladotrocol/radwiki/wiki/Radiance#primitive)
-* [Surse de lumina](https://github.com/vladotrocol/radwiki/wiki/Radiance#surse-de-lumina)
+    * [Descriere Scena](https://github.com/vladotrocol/radwiki/wiki/Radiance#descriere-scena)
+    * [Materiale](https://github.com/vladotrocol/radwiki/wiki/Radiance#materiale)
+    * [Primitive](https://github.com/vladotrocol/radwiki/wiki/Radiance#primitive)
+    * [Surse de lumina](https://github.com/vladotrocol/radwiki/wiki/Radiance#surse-de-lumina)
 * [Pipeline pentru rad general manual](https://github.com/vladotrocol/radwiki/wiki/Radiance#pipeline-pentru-rad-generat-manual)
     * [Scena mea](https://github.com/vladotrocol/radwiki/wiki/Radiance#scena-mea)
 
@@ -20,12 +21,14 @@
 
 ### Scena
 
+#### Descriere Scena
+
 * Scena este descrisa intr-un fisier de tip `.rad` .
 * Aici sunt enumerate pe rand toate sursele de lumina, materialele si obiectele geometrice.
 * Ordinea conteaza deoarece materialele trebuie definite inainte de a fi invocat.
 * Un material e invocat in descrierea surselor de lumina sau a obiectelor geometrice.
 
-### Materiale
+#### Materiale
 
 * Radiance are o serie de shadere predefinite descrise [aici](http://radsite.lbl.gov/radiance/refer/ray.html#Materials)
 
@@ -52,7 +55,7 @@ Un material pentru o sursa de lumina ar arata asa:
     0
     3  100  100  100
 
-### Primitive
+#### Primitive
 
 * O lista completa cu toate primitivele se gaseste [aici](http://radsite.lbl.gov/radiance/refer/ray.html#Surfaces)
 
@@ -65,7 +68,7 @@ Cu o sintaxa asemanatoare cu cea a materialelor putem defini o sfera:
 
 * Putem defini materialul (`plastic_albastru`), numele obiectului (`sfera_mea`), coordonatele xyz ale centrului sferei (`.7 1.125 .625`) si raza (`.125`).
 
-### Surse de lumina
+#### Surse de lumina
 
 * Pana acum am descoperit doar un tip de sursa de lumina, mai exact un obiect geometric ce radiaza lumina. Aceasta proprietate speciala a geometriei este data de tipul diferit de shader (in cazul nostru `light`):
 
