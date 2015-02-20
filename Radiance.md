@@ -5,6 +5,7 @@
 
 ### Cuprins
 
+* [Rezumat](https://github.com/vladotrocol/radwiki/wiki/Radiance#rezumat)
 * [Descriere Generala](https://github.com/vladotrocol/radwiki/wiki/Radiance#descriere-generala)
 * [Scena](https://github.com/vladotrocol/radwiki/wiki/Radiance#scena)
     * [Descriere Scena](https://github.com/vladotrocol/radwiki/wiki/Radiance#descriere-scena)
@@ -18,6 +19,9 @@
     * [Camera](https://github.com/vladotrocol/radwiki/wiki/Radiance#camera)
     * [Randare](https://github.com/vladotrocol/radwiki/wiki/Radiance#randare)
     * [Conversie imagini](https://github.com/vladotrocol/radwiki/wiki/Radiance#conversie-imagini)
+
+
+### Rezumat
 
 ### Descriere Generala
 
@@ -152,3 +156,6 @@ Un exemplu de sursa de lumina ar fi:
 
     * `ra_bmp test.pic > test.bmp`
 
+### Import `.obj`
+
+### 
