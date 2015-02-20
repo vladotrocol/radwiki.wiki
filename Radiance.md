@@ -159,6 +159,12 @@ Un exemplu de sursa de lumina ar fi:
 ### Import `.obj`
 
 #### Structura `.obj`
+
+* La exportarea unei scene 3d se genereaza mai multe fisiere:
+    * Descrierea geometriei in `.obj`
+    * Descrierea materialelor in `.mtl`
+    * un folder ce contine texturile referentiate
+
 #### Generare de date meta pentru `.obj`
 #### Convertirea in `.rad`
 #### Maparea materialelor
