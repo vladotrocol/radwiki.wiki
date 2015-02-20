@@ -1,6 +1,10 @@
 ### Cuprins
 
 * [Descriere Generala](https://github.com/vladotrocol/radwiki/wiki/Radiance#descriere-generala)
+* [Scena](https://github.com/vladotrocol/radwiki/wiki/Radiance#scena)
+* [Materiale](https://github.com/vladotrocol/radwiki/wiki/Radiance#materiale)
+* [Primitive](https://github.com/vladotrocol/radwiki/wiki/Radiance#primitive)
+* [Surse de lumina](https://github.com/vladotrocol/radwiki/wiki/Radiance#surse-de-lumina)
 
 ### Descriere Generala
 
@@ -19,7 +23,7 @@
 * Ordinea conteaza deoarece materialele trebuie definite inainte de a fi invocat.
 * Un material e invocat in descrierea surselor de lumina sau a obiectelor geometrice.
 
-### Materialele
+### Materiale
 
 * Radiance are o serie de shadere predefinite descrise [aici](http://radsite.lbl.gov/radiance/refer/ray.html#Materials)
 
@@ -59,7 +63,7 @@ Cu o sintaxa asemanatoare cu cea a materialelor putem defini o sfera:
 
 * Putem defini materialul (`plastic_albastru`), numele obiectului (`sfera_mea`), coordonatele xyz ale centrului sferei (`.7 1.125 .625`) si raza (`.125`).
 
-### Sursele de lumina
+### Surse de lumina
 
 * Pana acum am descoperit doar un tip de sursa de lumina, mai exact un obiect geometric ce radiaza lumina. Aceasta proprietate speciala a geometriei este data de tipul diferit de shader (in cazul nostru `light`):
 
