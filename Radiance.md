@@ -76,6 +76,8 @@ Un exemplu de sursa de lumina ar fi:
 
 * Un exemplu de scena scrisa manual se gaseste [aici](https://github.com/vladotrocol/radwiki/wiki/Example-.rad-file)
 
+#### Octree
+
 * Pentru ca scena sa fie parcursa de ray-tracer intr-un mod cat mai eficient, fisierul rad este convertit intr-o structura de date de tip `octree` optimizata in acest scop.
 
 * Pentru a converti `.rad` in `.oct` se foloseste urmatoarea comanda:
@@ -84,11 +86,15 @@ Un exemplu de sursa de lumina ar fi:
 
 * Odata ce avem `test.oct` generat il putem folosi pentru a porni randarea efectiva.
 
+#### Preview
+
 * Pentru o previzualizare rapida folositi comanda `rvu`:
 
     * `rvu -vp -.4 -.4 -5 -vd 0 0 1 -vu 0 1 0 -vh 54 -vv 54 -av 0.02 0.02 0.02 test.oct`
 
 * De retinut e ca `rvu` trebuie folosit numai pentru vizualizare rapida si mai ales pentru pozitionarea camerei si nu pentru a genera imaginea finala.
+
+#### Camera
 
 * Am sa vorbesc acum un pic despre parametrii trimisi mai sus:
 
@@ -113,11 +119,14 @@ Un exemplu de sursa de lumina ar fi:
     * `rvu -vf test_view.vf -av .02 .02 .02 test.oct`
     * Camera aleasa de mine se gaseste [aici](https://github.com/vladotrocol/radwiki/wiki/Camera-File)
 
+#### Randare
+
 * Randarea propriu-zisa se face folosind comanda `rpict`:
     * `rpict -vf test_view.vf -av .02 .02 .02 test.oct > test.pic`
     * `rpict` poate scoate output-ul intr-un fisier `.pic` sau `.hdr`
     * Atentie! nu rulati fara sa precizati fisierul de output
 
+#### Conversie imagini
 * Pentru a deschide imaginea cu usurinta o convertim intr-un `.bmp`:
 
     * `ra_bmp test.pic > test.bmp`
