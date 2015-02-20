@@ -168,9 +168,10 @@ Un exemplu de sursa de lumina ar fi:
     * Comment cu date de provenienta
     * Importarea librariei de materiale
     * O enumerare de grupuri (`g`) si obiecte (`o`) in functie de cum a fost structurata scena
-    * In fiecare grup o enumerare de fete descrise prin:
+    * In fiecare grup o enumerare de poligoane descrise prin:
         * Material
-        * Descriere detaliata a fiecarui vertex
+        * Pozitia fiecarui vertex
+        * Pozitia a vertexului UV pentru textura
         * Descriere a fetelor
     * Mai multe informatii [aici](http://en.wikipedia.org/wiki/Wavefront_.obj_file)
 
