@@ -94,7 +94,7 @@ Un exemplu de sursa de lumina ar fi:
     * `-vu 0 1 0` seteaza ca axa y sa fie cea verticala ecranului.
     * `-vh 54`  si `-vv 54` reprezinta rezolutia pe orizontala si respectiv verticala
     * `-av .02 .02 .02` seteaza o lumina ambientala (RGB)
-    * [Imgur](http://i.imgur.com/dxxsQu4.png)
+    * ![camera](http://i.imgur.com/dxxsQu4.png)
 
 * Diverse camere sau view-uri pot fi salvate in fisiere `.vf` ce pot fi scrise manual:
 
