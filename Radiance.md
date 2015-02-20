@@ -19,6 +19,7 @@
     * [Camera](https://github.com/vladotrocol/radwiki/wiki/Radiance#camera)
     * [Randare](https://github.com/vladotrocol/radwiki/wiki/Radiance#randare)
     * [Conversie imagini](https://github.com/vladotrocol/radwiki/wiki/Radiance#conversie-imagini)
+* [Import .obj](https://github.com/vladotrocol/radwiki/wiki/Radiance#import-obj)
 
 
 ### Rezumat
