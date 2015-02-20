@@ -92,7 +92,21 @@ Un exemplu de sursa de lumina ar fi:
 
     * `-vp -.4 -.4 -5` si `-vd 0 0 1` reprezinta pozitia si directia in care camera priveste.
     * `-vu 0 1 0` seteaza ca axa y sa fie cea verticala ecranului.
-    * `-vh 54`  si `-vv 54` reprezinta rezolution pe orizontala si respectiv verticala
+    * `-vh 54`  si `-vv 54` reprezinta rezolutia pe orizontala si respectiv verticala
     * `-av .02 .02 .02` seteaza o lumina ambientala (RGB)
 
- 
+* Diverse camere sau view-uri pot fi salvate in fisiere `.vf` ce pot fi scrise manual:
+
+    * `rvu -vp -.4 -.4 -5 -vd 0 0 1 -vu 0 1 0 -vh 54 -vv 54`
+
+* Sau pot fi generate de GUI. 
+
+    * Rulam comanda : `rvu -vp -.4 -.4 -5 -vd 0 0 1 -vu 0 1 0 -vh 54 -vv 54 -av 0.02 0.02 0.02 test.oct`
+    * Repozitionam camera din GUI
+    * In campul consola (unde bagi comenzi) : `view test_view.vf`
+
+* Pentru a incarca un fiesier camera folosim flagul `-vf`, in exemplul nostru:
+    
+    * `rvu -vf test_view.vf -av .02 .02 .02 test.oct`
+    * Camera aleasa de mine se gaseste [aici]()
+  
