@@ -11,7 +11,8 @@
     * [Octree](https://github.com/vladotrocol/radwiki/wiki/Radiance#octree)
     * [Preview](https://github.com/vladotrocol/radwiki/wiki/Radiance#preview)
     * [Camera](https://github.com/vladotrocol/radwiki/wiki/Radiance#camera)
-    * [Octree](https://github.com/vladotrocol/radwiki/wiki/Radiance#octree)
+    * [Randare](https://github.com/vladotrocol/radwiki/wiki/Radiance#randare)
+    * [Conversie imagini](https://github.com/vladotrocol/radwiki/wiki/Radiance#conversie-imagini)
 
 ### Descriere Generala
 
