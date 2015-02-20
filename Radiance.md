@@ -109,6 +109,6 @@ Un exemplu de sursa de lumina ar fi:
 * Pentru a incarca un fiesier camera folosim flagul `-vf`, in exemplul nostru:
     
     * `rvu -vf test_view.vf -av .02 .02 .02 test.oct`
-    * Camera aleasa de mine se gaseste [aici]()
+    * Camera aleasa de mine se gaseste [aici](https://github.com/vladotrocol/radwiki/wiki/Camera-File)
 
   
