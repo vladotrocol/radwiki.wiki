@@ -163,7 +163,16 @@ Un exemplu de sursa de lumina ar fi:
 * La exportarea unei scene 3d se genereaza mai multe fisiere:
     * Descrierea geometriei in `.obj`
     * Descrierea materialelor in `.mtl`
-    * un folder ce contine texturile referentiate
+    * Un folder ce contine texturile referentiate
+* Fisierul `.obj` este structural astfel:
+    * Comment cu date de provenienta
+    * Importarea librariei de materiale
+    * O enumerare de grupuri (`g`) si obiecte (`o`) in functie de cum a fost structurata scena
+    * In fiecare grup o enumerare de fete descrise prin:
+        * Material
+        * Descriere detaliata a fiecarui vertex
+        * Descriere a fetelor
+    * Mai multe informatii [aici](http://en.wikipedia.org/wiki/Wavefront_.obj_file)
 
 #### Generare de date meta pentru `.obj`
 #### Convertirea in `.rad`
