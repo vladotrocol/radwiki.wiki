@@ -6,6 +6,7 @@
 * [Primitive](https://github.com/vladotrocol/radwiki/wiki/Radiance#primitive)
 * [Surse de lumina](https://github.com/vladotrocol/radwiki/wiki/Radiance#surse-de-lumina)
 * [Pipeline pentru rad general manual](https://github.com/vladotrocol/radwiki/wiki/Radiance#pipeline-pentru-rad-generat-manual)
+    * [Scena mea](https://github.com/vladotrocol/radwiki/wiki/Radiance#scena-mea)
 
 ### Descriere Generala
 
