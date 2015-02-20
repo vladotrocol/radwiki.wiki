@@ -78,13 +78,13 @@ Un exemplu de sursa de lumina ar fi:
 
 * Pentru a converti `.rad` in `.oct` se foloseste urmatoarea comanda:
  
-`oconv test.rad > test.oct`
+    * `oconv test.rad > test.oct`
 
 * Odata ce avem `test.oct` generat il putem folosi pentru a porni randarea efectiva.
 
 * Pentru o previzualizare rapida folositi comanda `rvu`:
 
-`rvu -vp -.4 -.4 -5 -vd 0 0 1 -vu 0 1 0 -vh 54 -vv 54 -av 0.02 0.02 0.02 test.oct`
+    * `rvu -vp -.4 -.4 -5 -vd 0 0 1 -vu 0 1 0 -vh 54 -vv 54 -av 0.02 0.02 0.02 test.oct`
 
 * De retinut e ca `rvu` trebuie folosit numai pentru vizualizare rapida si mai ales pentru pozitionarea camerei si nu pentru a genera imaginea finala.
 
