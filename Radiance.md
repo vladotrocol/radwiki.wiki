@@ -2,7 +2,7 @@
 
 ### Descriere Generala
 
-* Radiance e un raytracer gratuit si open-source care foloseste metoda _Backtracing_. Aceasta presupune setarea unui punct de referinta (aka viewpoint) de la care se reconstruieste drumul razelor catre sursele de lumina.
+* Radiance e un ray-tracer gratuit si open-source care foloseste metoda _Backwards ray-tracing_. Aceasta presupune setarea unui punct de referinta (a.k.a. view point) de la care se reconstruieste drumul razelor catre sursele de lumina.
 
 * Inputul pentru Radiance presupune o lista de obiecte geometrice, materiale si surse de lumina.
 
@@ -74,4 +74,8 @@ Un exemplu de sursa de lumina ar fi:
 
 * Un exemplu de scena scrisa manual se gaseste [aici](https://github.com/vladotrocol/radwiki/wiki/Example-.rad-file)
 
-* 
+* Pentru ca scena sa fie parcursa de ray-tracer intr-un mod cat mai eficient, fisierul rad este convertit intr-o structura de date de tip `octree` optimizata in acest scop.
+
+* Pentru a converti `.rad` in `.oct` se foloseste urmatoarea comanda: 
+`oconv test.rad > test.oct`
+
