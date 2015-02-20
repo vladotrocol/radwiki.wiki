@@ -80,3 +80,8 @@ Un exemplu de sursa de lumina ar fi:
  
 `oconv test.rad > test.oct`
 
+* Odata ce avem `test.oct` generat il putem folosi pentru a porni randarea efectiva.
+
+* Pentru o previzualizare rapida folotiti comanda `rvu`:
+
+`rvu -vp -.4 -.4 -5 -vd 0 0 1 -vu 0 1 0 -vh 54 -vv 54 -av 0.02 0.02 0.02 test.oct`
