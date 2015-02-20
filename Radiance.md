@@ -1,4 +1,6 @@
-## Continut
+### Cuprins
+
+* [Descriere Generala](https://github.com/vladotrocol/radwiki/wiki/Radiance#descriere-generala)## Continut
 
 ### Descriere Generala
 
