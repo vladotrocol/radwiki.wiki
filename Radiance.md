@@ -1,9 +1,7 @@
 ### Link-uri utile
-[Radiance Tutorial](http://radsite.lbl.gov/radiance/refer/tutorial.html)
-
-[Radiiance Reference](http://radsite.lbl.gov/radiance/refer/ray.html)
-
-[Documentatie OBJ](http://en.wikipedia.org/wiki/Wavefront_.obj_file)
+* [Radiance Tutorial](http://radsite.lbl.gov/radiance/refer/tutorial.html)
+* [Radiiance Reference](http://radsite.lbl.gov/radiance/refer/ray.html)
+* [Documentatie OBJ](http://en.wikipedia.org/wiki/Wavefront_.obj_file)
 
 ### Lista de fisiere
 
