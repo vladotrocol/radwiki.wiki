@@ -90,9 +90,9 @@ Un exemplu de sursa de lumina ar fi:
 
 * Am sa vorbesc acum un pic despre parametrii trimisi mai sus:
 
-** `-vp -.4 -.4 -5` si `-vd 0 0 1` reprezinta pozitia si directia in care camera priveste.
-** `-vu 0 1 0` seteaza ca axa y sa fie cea verticala ecranului.
-** `-vh 54`  si `-vv 54` reprezinta rezolution pe orizontala si respectiv verticala
-** `-av .02 .02 .02` seteaza o lumina ambientala (RGB)
+..* `-vp -.4 -.4 -5` si `-vd 0 0 1` reprezinta pozitia si directia in care camera priveste.
+..* `-vu 0 1 0` seteaza ca axa y sa fie cea verticala ecranului.
+..* `-vh 54`  si `-vv 54` reprezinta rezolution pe orizontala si respectiv verticala
+..* `-av .02 .02 .02` seteaza o lumina ambientala (RGB)
 
  
