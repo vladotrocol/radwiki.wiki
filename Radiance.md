@@ -72,6 +72,6 @@ Un exemplu de sursa de lumina ar fi:
 
 ### Pipeline pentru `.rad` generat manual
 
-* Un exemplu de scena scrisa manual se gaseste [aici]()
+* Un exemplu de scena scrisa manual se gaseste [aici](https://github.com/vladotrocol/radwiki/wiki/Example-.rad-file)
 
 * 
