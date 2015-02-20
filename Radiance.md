@@ -1,3 +1,8 @@
+### Lista de fisiere
+
+* [.rad](https://github.com/vladotrocol/radwiki/wiki/Example-.rad-file)
+* [.vf](https://github.com/vladotrocol/radwiki/wiki/Camera-File)
+
 ### Cuprins
 
 * [Descriere Generala](https://github.com/vladotrocol/radwiki/wiki/Radiance#descriere-generala)
