@@ -111,7 +111,11 @@ Un exemplu de sursa de lumina ar fi:
     * `rvu -vf test_view.vf -av .02 .02 .02 test.oct`
     * Camera aleasa de mine se gaseste [aici](https://github.com/vladotrocol/radwiki/wiki/Camera-File)
 
-* Randarea propriu-zisa se face folosing comanda `rpict`:
-    * `rpict -vf test_view.vf -av .02 .02 .02 test.oct > test.pic
+* Randarea propriu-zisa se face folosind comanda `rpict`:
+    * `rpict -vf test_view.vf -av .02 .02 .02 test.oct > test.pic`
     * `rpict` poate scoate output-ul intr-un fisier `.pic` sau `.hdr`
-    * Atentie! nu rulati fara sa precizati fisierul de output 
+    * Atentie! nu rulati fara sa precizati fisierul de output
+
+* Pentru a deschide imaginea cu usurinta o convertimp intr-un `.bmp`:
+
+    * `ra_bmp test.pic > test.bmp`
