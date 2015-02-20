@@ -76,6 +76,7 @@ Un exemplu de sursa de lumina ar fi:
 
 * Pentru ca scena sa fie parcursa de ray-tracer intr-un mod cat mai eficient, fisierul rad este convertit intr-o structura de date de tip `octree` optimizata in acest scop.
 
-* Pentru a converti `.rad` in `.oct` se foloseste urmatoarea comanda: 
+* Pentru a converti `.rad` in `.oct` se foloseste urmatoarea comanda:
+ 
 `oconv test.rad > test.oct`
 
