@@ -158,4 +158,14 @@ Un exemplu de sursa de lumina ar fi:
 
 ### Import `.obj`
 
-### 
+#### Structura `.obj`
+#### Generare de date meta pentru `.obj`
+#### Convertirea in `.rad`
+#### Maparea materialelor
+#### Pipeline-ul gandit de mine
+
+### Falsecolor
+
+#### Requirements
+#### Generate LUX Map
+####
