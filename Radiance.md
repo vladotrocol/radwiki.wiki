@@ -30,14 +30,14 @@ Sa luam ca exemplu materialul `plastic`
 
 * Variabelele pe care dorim sa le modificam sunt `mat_name` pentru a defini numele de referinta, `red green blue` pentru a defini culoarea `[0.0 - 1.0]` si `spec rough` pentru a seta specularitatea si asprimea (intervalele recomandate sunt `[0.0 - 0.1]` si `[0.0 -0.2]` )
 
-Un material din plastic albastru inchis cu numele `plastic_albastru` ar arata asa:
+    * Un material din plastic albastru inchis cu numele `plastic_albastru` ar arata asa:
 
     void plastic plastic_albastru
     0
     0
     5 .3 .3 .8 .05 .1
 
-Un material pentru o sursa de lumina ar arata asa:
+    * Un material pentru o sursa de lumina ar arata asa:
 
     void light bright
     0
@@ -116,6 +116,7 @@ Un exemplu de sursa de lumina ar fi:
     * `rpict` poate scoate output-ul intr-un fisier `.pic` sau `.hdr`
     * Atentie! nu rulati fara sa precizati fisierul de output
 
-* Pentru a deschide imaginea cu usurinta o convertimp intr-un `.bmp`:
+* Pentru a deschide imaginea cu usurinta o convertim intr-un `.bmp`:
 
     * `ra_bmp test.pic > test.bmp`
+
