@@ -82,6 +82,17 @@ Un exemplu de sursa de lumina ar fi:
 
 * Odata ce avem `test.oct` generat il putem folosi pentru a porni randarea efectiva.
 
-* Pentru o previzualizare rapida folotiti comanda `rvu`:
+* Pentru o previzualizare rapida folositi comanda `rvu`:
 
 `rvu -vp -.4 -.4 -5 -vd 0 0 1 -vu 0 1 0 -vh 54 -vv 54 -av 0.02 0.02 0.02 test.oct`
+
+* De retinut e ca `rvu` trebuie folosit numai pentru vizualizare rapida si mai ales pentru pozitionarea camerei si nu pentru a genera imaginea finala.
+
+* Am sa vorbesc acum un pic despre parametrii trimisi mai sus:
+
+** `-vp -.4 -.4 -5` si `-vd 0 0 1` reprezinta pozitia si directia in care camera priveste.
+** `-vu 0 1 0` seteaza ca axa y sa fie cea verticala ecranului.
+** `-vh 54`  si `-vv 54` reprezinta rezolution pe orizontala si respectiv verticala
+** `-av .02 .02 .02` seteaza o lumina ambientala (RGB)
+
+ 
