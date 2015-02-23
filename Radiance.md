@@ -251,6 +251,9 @@ Toate poligoanele din obiectul `Cube` primesc materialul `white`:
          -0.537873          -0.057997           1.154378
          -1.052088            -0.0646           0.954513
 
+* Toate poligoanele ce in `.obj` aveau materialul `Translucent_Glass_Blue` primesc materialul `glass`
+* Ce ramane primeste `default`
+
 ### Falsecolor
 
 #### Definitii
