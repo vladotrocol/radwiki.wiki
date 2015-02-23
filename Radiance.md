@@ -41,12 +41,16 @@
 
 * Octree: `oconv test.rad > test.oct`
 * Preview la rad: `rvu -vf test_view.vf -av .02 .02 .02 test.oct`
-* Fisier camera:
+* Fisier camera: `rvu -vp 0 0 -5 -vd 0 0 1 -vu 0 1 0 -vh 54 -vv 54`
 * Randare: `rpict -vf test_view.vf -av .02 .02 .02 test.oct > test.pic` 
 * Bmp: `ra_bmp test.pic > test.bmp` 
 * Obj2rad: `obj2rad test.obj > test.rad`
 * Obj meta: `obj2rad -n test.obj > test_m.rad`   
 * Obj2rad cu map:`obj2rad -m file.map test.obj > test.rad`
+* Falsecolor cu 1 hdr: `perl falsecolor.pl −ip irrad.hdr > falsecolor.hdr`
+* Falsecolor cu 2 hdr: `perl falsecolor.pl −i irrad.hdr −p rad.hdr > lux.hdr`
+* Falsecolor cu 10 contururi, scara 200, magnitudine 20, logaritmica, unitate LUX:
+`perl falsecolor.pl −i irrad.hdr −p rad.hdr -cl -n 10 -s 200 -m 20 -log 2 -l Lux> lux.hdr`
 
 ### Descriere Generala
 
