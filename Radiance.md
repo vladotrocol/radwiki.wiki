@@ -239,7 +239,7 @@ test.map:
 
 .
 
-    * Toate poligoanele din obiectul `Cube` primesc materialul `white`:
+Toate poligoanele din obiectul `Cube` primesc materialul `white`:
 
 `test.rad:`
 
