@@ -193,7 +193,7 @@ Un exemplu de sursa de lumina ar fi:
 * Unul din parametrii, mai exact `-n`, are rolul de a crea un fisier meta care descrie structura obj-ului.
 * Comanda executata este urmatoarea: `obj2rad -n test.obj > test_meta.rad
 * Informatiile din fisierul meta pot fi mai apoi folosita ca indrumator pentru a genera fisierul de mapare a materialelor.
-* Exemplu de fisier meta generap pe obj-ul meu [aici]()
+* Exemplu de fisier meta generap pe obj-ul meu [aici](https://github.com/vladotrocol/radwiki/wiki/Exemplu-de-Obj-Meta)
  
 #### Convertirea in `.rad`
 #### Maparea materialelor
