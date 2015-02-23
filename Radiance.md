@@ -233,7 +233,17 @@ test.rad:
               6.083834                  0          -6.083834
              -6.083834                  0          -6.083834
 
+    * Toate poligoanele din obiectul `Cube` primesc materialul `white`:
 
+test.rad:
+
+    white polygon Cube.2
+    0
+    0
+    9
+          -0.63092          -0.226328           0.592326
+         -0.537873          -0.057997           1.154378
+         -1.052088            -0.0646           0.954513
 
 
 #### Pipeline-ul gandit de mine
