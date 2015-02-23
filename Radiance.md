@@ -196,6 +196,10 @@ Un exemplu de sursa de lumina ar fi:
 * Exemplu de fisier meta generap pe obj-ul meu [aici](https://github.com/vladotrocol/radwiki/wiki/Exemplu-de-Obj-Meta)
  
 #### Convertirea in `.rad`
+
+* Convertirea unui `.obj` in `.rad` e foarte simpla:
+    * `obj2rad test.obj > test.rad`
+
 #### Maparea materialelor
 #### Pipeline-ul gandit de mine
 
