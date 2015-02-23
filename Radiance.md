@@ -257,10 +257,13 @@ test.map:
 
 * Falsecolor
 Algoritmul care generaza un **luminance map**
+
 * Luminance
-Cantitatea de lumina care parcurge (trece prin), este emisa sau reflectata de scena.
+Cantitatea de lumina care **parcurge** (trece prin), este **emisa** sau **reflectata** de scena.
+
 * Radiance
 Cantitatea de lumina **emisa** de scena : [docs](http://en.wikipedia.org/wiki/Radiance)
+
 * Irradiance
 Cantitatea de lumina **primita** de scena : [docs](http://en.wikipedia.org/wiki/Irradiance)
 
