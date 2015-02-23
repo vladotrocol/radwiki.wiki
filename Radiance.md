@@ -39,6 +39,15 @@
 
 ### Rezumat
 
+* Octree: `oconv test.rad > test.oct`
+* Preview la rad: `rvu -vf test_view.vf -av .02 .02 .02 test.oct`
+* Fisier camera:
+* Randare: `rpict -vf test_view.vf -av .02 .02 .02 test.oct > test.pic` 
+* Bmp: `ra_bmp test.pic > test.bmp` 
+* Obj2rad: `obj2rad test.obj > test.rad`
+* Obj meta: `obj2rad -n test.obj > test_m.rad`   
+* Obj2rad cu map:`obj2rad -m file.map test.obj > test.rad`
+
 ### Descriere Generala
 
 * Radiance e un ray-tracer gratuit si open-source care foloseste metoda _Backwards ray-tracing_. Aceasta presupune setarea unui punct de referinta (a.k.a. view point) de la care se reconstruieste drumul razelor catre sursele de lumina.
