@@ -253,6 +253,9 @@ test.map:
 
 ### Falsecolor
 
+    * `falsecolor.pl` e un script perl inclus in pachetul radiance si pentru a-l rula in command prompt trebuie instalat perl de [aici](http://padre.perlide.org/download.html) sau alte surse.
+    * Inputul pentru falsecolor poate fi o imagine hdr f
+
 #### Requirements
 #### Generate LUX Map
 ####
