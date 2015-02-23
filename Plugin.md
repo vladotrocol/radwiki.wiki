@@ -20,3 +20,23 @@
 
 #### Toolbar
 
+* In fisierul `\maxwell\lib\ui\toolbar.rb` gasim definitia toolbarului folosit de Sketchup.
+
+* Obiectul toolbar este initializat : `@tb = nil`
+
+* Metoda `create_button` primeste ca parametrii obiectul `@tb`, titlul, o imagine, o conditie de executare si codul ce trebuie executat can buutonul a apasat.
+
+* Metoda `create_toolbar` initializeaza toolbarul si adauga pe rand toate butoanele.
+
+* Pe noi ne intereseaza doar butonul de export iar pe celelalte le putem sterge sau comenta.
+
+* Vom schimba numai titlus si imaginea:
+ 
+    create_button(@tb,
+          "Sefaira",               
+          "s", 
+          lambda { MX.is_suite? }) do
+          Export.export('msx') 
+    end
+
+* Imaginile sunt salvate in folderul `\maxwell\img\` sub numele de `s_16.png` si `s_24.png`. Nu trebuie decat sa trimitem ca parametru `s` deoarece functia `create_button` stie automat sa faca restul.
