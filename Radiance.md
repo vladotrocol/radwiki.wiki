@@ -1,7 +1,11 @@
 ### Link-uri utile
 * [Radiance Tutorial](http://radsite.lbl.gov/radiance/refer/tutorial.html)
-* [Radiiance Reference](http://radsite.lbl.gov/radiance/refer/ray.html)
+* [Radiance Reference](http://radsite.lbl.gov/radiance/refer/ray.html)
+* [Radiance wiki](http://www.bozzograo.net/radiancewiki/doku.php)
 * [Documentatie OBJ](http://en.wikipedia.org/wiki/Wavefront_.obj_file)
+* [Science behind Radiance](http://cg.informatik.uni-freiburg.de/course_notes/graphics_04_lighting.pdf)
+* [Mailinglist: radiance pe textura](http://radsite.lbl.gov/radiance/digests_html/v2n9.html#ILLUMINATION_MAPS)
+* [Mailinglist: radiance si materiale importate](http://www.radiance-online.org/pipermail/radiance-general/2010-May/006810.html)
 
 ### Lista de fisiere
 
