@@ -208,7 +208,11 @@ Un exemplu de sursa de lumina ar fi:
     * Pentru fiecare poligon care are materialul `x` in `.obj` inlocuieste campul materialului din poligonul respectiv din `.rad` cu materialul `y`.
     * In rest foloseste materialul `default`
 * Un exemplu simplu (ce nu merge cu fisirele folosite mai sus) gasiti [aici](https://github.com/vladotrocol/radwiki/wiki/Exemplu-de-.map)
+
 * Si aici:
+
+test.map:
+
       default ;
       white (Object "Cube");
       black (Object "Plane");
@@ -217,6 +221,9 @@ Un exemplu de sursa de lumina ar fi:
 * In traducere:
 
     * Toate poligoanele din obiectul `Plane` primesc materialul black:
+
+test.rad:
+
         black polygon Plane.1
         0
         0
