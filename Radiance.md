@@ -29,6 +29,7 @@
     * [Modelul meu](https://github.com/vladotrocol/radwiki/wiki/Radiance#modelul-meu)
     * [Generare de date meta pentru obj](https://github.com/vladotrocol/radwiki/wiki/Radiance#generare-de-date-meta-pentru-obj)
     * [Convertirea in rad](https://github.com/vladotrocol/radwiki/wiki/Radiance#convertirea-in-rad)
+    * [Maparea Materialelor](https://github.com/vladotrocol/radwiki/wiki/Radiance#maparea-materialelor) 
 
 
 ### Rezumat
