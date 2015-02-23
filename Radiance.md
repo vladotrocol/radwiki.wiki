@@ -233,6 +233,8 @@ test.rad:
               6.083834                  0          -6.083834
              -6.083834                  0          -6.083834
 
+.
+
     * Toate poligoanele din obiectul `Cube` primesc materialul `white`:
 
 test.rad:
