@@ -259,17 +259,11 @@ test.map:
 
 Algoritmul care generaza un **luminance map**
 
-* Luminance
+* _**Luminance**_ = cantitatea de lumina care **parcurge** (trece prin), este **emisa** sau **reflectata** de scena.
 
-Cantitatea de lumina care **parcurge** (trece prin), este **emisa** sau **reflectata** de scena.
+* _**Radiance**_ = cantitatea de lumina **emisa** de scena : [docs](http://en.wikipedia.org/wiki/Radiance)
 
-* Radiance
-
-Cantitatea de lumina **emisa** de scena : [docs](http://en.wikipedia.org/wiki/Radiance)
-
-* Irradiance
-
-Cantitatea de lumina **primita** de scena : [docs](http://en.wikipedia.org/wiki/Irradiance)
+* _**Irradiance**_ = cantitatea de lumina **primita** de scena : [docs](http://en.wikipedia.org/wiki/Irradiance)
 
 * `falsecolor.pl` e un script perl inclus in pachetul radiance si pentru a-l rula in command prompt trebuie instalat perl de [aici](http://padre.perlide.org/download.html) sau alte surse.
 
