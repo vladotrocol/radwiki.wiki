@@ -263,7 +263,11 @@ test.map:
 
 * _**Irradiance**_ = cantitatea de lumina **primita** de scena : [docs](http://en.wikipedia.org/wiki/Irradiance)
 
+#### `falsecolor.pl`
+
 * `falsecolor.pl` e un script perl inclus in pachetul radiance si pentru a-l rula in command prompt trebuie instalat perl de [aici](http://padre.perlide.org/download.html) sau alte surse.
+
+##### Input
 
 * Inputul pentru falsecolor poate fi o imagine hdr in formatul standard `.hdr` sau un formatul specific motorului radiance `.pic` care contine informatia de radiance.
 
@@ -271,7 +275,6 @@ test.map:
 
 * De asemenea pot fi folosite doua imagini hdr una reprezentand scena randata ce contine valori de _radiance_ si una care contine valorile de _irradiance_. 
 
-`perl falsecolor.pl −i irrad.hdr −p rad.hdr > lux.hdr
+`perl falsecolor.pl −i irrad.hdr −p rad.hdr > lux.hdr`
 
-#### Generate LUX Map
-####
+##### Parametrii
