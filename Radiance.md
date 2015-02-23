@@ -145,7 +145,7 @@ Un exemplu de sursa de lumina ar fi:
 
 * Pentru a converti `.rad` in `.oct` se foloseste urmatoarea comanda:
  
-    * `oconv test.rad > test.oct`
+    * `oconv test.rad > test.oct` [docs](http://radsite.lbl.gov/radiance/man_html/oconv.1.html)
 
 * Odata ce avem `test.oct` generat il putem folosi pentru a porni randarea efectiva.
 
@@ -153,7 +153,7 @@ Un exemplu de sursa de lumina ar fi:
 
 * Pentru o previzualizare rapida folositi comanda `rvu`:
 
-    * `rvu -vp -.4 -.4 -5 -vd 0 0 1 -vu 0 1 0 -vh 54 -vv 54 -av 0.02 0.02 0.02 test.oct`
+    * `rvu -vp -.4 -.4 -5 -vd 0 0 1 -vu 0 1 0 -vh 54 -vv 54 -av 0.02 0.02 0.02 test.oct` [docs](http://radsite.lbl.gov/radiance/man_html/rvu.1.html)
 
 * De retinut e ca `rvu` trebuie folosit numai pentru vizualizare rapida si mai ales pentru pozitionarea camerei si nu pentru a genera imaginea finala.
 
@@ -185,14 +185,14 @@ Un exemplu de sursa de lumina ar fi:
 #### Randare
 
 * Randarea propriu-zisa se face folosind comanda `rpict`:
-    * `rpict -vf test_view.vf -av .02 .02 .02 test.oct > test.pic`
+    * `rpict -vf test_view.vf -av .02 .02 .02 test.oct > test.pic` [docs](http://radsite.lbl.gov/radiance/man_html/rpict.1.html)
     * `rpict` poate scoate output-ul intr-un fisier `.pic` sau `.hdr`
     * Atentie! nu rulati fara sa precizati fisierul de output
 
 #### Conversie imagini
 * Pentru a deschide imaginea cu usurinta o convertim intr-un `.bmp`:
 
-    * `ra_bmp test.pic > test.bmp`
+    * `ra_bmp test.pic > test.bmp` [docs](http://radsite.lbl.gov/radiance/man_html/ra_bmp.1.html)
 
 ### Import `.obj`
 
@@ -229,7 +229,7 @@ Un exemplu de sursa de lumina ar fi:
 #### Convertirea in `.rad`
 
 * Convertirea unui `.obj` in `.rad` e foarte simpla:
-    * `obj2rad test.obj > test.rad`
+    * `obj2rad test.obj > test.rad` [docs](http://radsite.lbl.gov/radiance/man_html/obj2rad.1.html)
 
 #### Maparea materialelor
 
@@ -305,7 +305,7 @@ Toate poligoanele din obiectul `Cube` primesc materialul `white`:
 
 * Inputul pentru falsecolor poate fi o imagine hdr in formatul standard `.hdr` sau un formatul specific motorului radiance `.pic` care contine informatia de radiance.
 
-`perl falsecolor.pl −ip irrad.hdr > falsecolor.hdr`
+`perl falsecolor.pl −ip irrad.hdr > falsecolor.hdr` [docs](http://radsite.lbl.gov/radiance/man_html/falsecolor.1.html)
 
 * De asemenea pot fi folosite doua imagini hdr una reprezentand scena randata ce contine valori de _radiance_ si una care contine valorile de _irradiance_. 
 
