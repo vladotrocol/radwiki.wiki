@@ -26,6 +26,7 @@
     * [Conversie imagini](https://github.com/vladotrocol/radwiki/wiki/Radiance#conversie-imagini)
 * [Import .obj](https://github.com/vladotrocol/radwiki/wiki/Radiance#import-obj)
     * [Structura .obj](https://github.com/vladotrocol/radwiki/wiki/Radiance#structura-obj)
+    * [Modelul meu](https://github.com/vladotrocol/radwiki/wiki/Radiance#modelul-meu)
 
 
 ### Rezumat
