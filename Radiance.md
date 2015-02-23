@@ -256,6 +256,10 @@ test.map:
 #### Definitii
 
 * Falsecolor
+    * Algoritmul care generaza un **luminance map**
+
+* Luminance
+    * Cantitatea de lumina care parcurge (trece prin), este emisa sau reflectata de scena.
 
 * Radiance
     * Cantitatea de lumina **emisa** de scena : [docs](http://en.wikipedia.org/wiki/Radiance)
@@ -265,9 +269,13 @@ test.map:
 
 * `falsecolor.pl` e un script perl inclus in pachetul radiance si pentru a-l rula in command prompt trebuie instalat perl de [aici](http://padre.perlide.org/download.html) sau alte surse.
 
-* Inputul pentru falsecolor poate fi o imagine hdr in formatul standard `.hdr` sau un formatul specific motorului radiance `.pic`
+* Inputul pentru falsecolor poate fi o imagine hdr in formatul standard `.hdr` sau un formatul specific motorului radiance `.pic` care contine informatia de radiance.
 
-* De asemenea pot fi folosite doua imagini hdr una reprezentand scena randata 
+`perl falsecolor.pl −ip irrad.hdr > falsecolor.hdr`
+
+* De asemenea pot fi folosite doua imagini hdr una reprezentand scena randata ce contine valori de _radiance_ si una care contine valorile de _irradiance_. 
+
+`perl falsecolor.pl −i irrad.hdr −p rad.hdr > lux.hdr
 
 #### Generate LUX Map
 ####
