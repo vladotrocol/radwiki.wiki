@@ -224,7 +224,7 @@ test.map:
 
 * In traducere:
 
-    * Toate poligoanele din obiectul `Plane` primesc materialul black:
+Toate poligoanele din obiectul `Plane` primesc materialul black:
 
 `test.rad:`
 
