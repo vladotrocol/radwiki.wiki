@@ -32,6 +32,7 @@
     * [Maparea Materialelor](https://github.com/vladotrocol/radwiki/wiki/Radiance#maparea-materialelor)
 * [Falsecolor](https://github.com/vladotrocol/radwiki/wiki/Radiance#falsecolor)
     * [Definitii](https://github.com/vladotrocol/radwiki/wiki/Radiance#definitii)
+    * [Falsecolor.pl](https://github.com/vladotrocol/radwiki/wiki/Radiance#falsecolor.pl)
 
 
 ### Rezumat
