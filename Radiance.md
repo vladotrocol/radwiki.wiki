@@ -206,7 +206,28 @@ Un exemplu de sursa de lumina ar fi:
 * Procesul e urmatorul:
     * Pentru fiecare grup sau obiect adauga la campul de material (din `.rad`) numele ales de mine pentru toate poligoanele ce apartin acestui grup sau obiect.
     * Pentru fiecare poligon care are materialul `x` in `.obj` inlocuieste campul materialului din poligonul respectiv din `.rad` cu materialul `y`.
-* Un exemplu simplu (ce nu merge cu fisirele folosite mai sus) gasiti [aici]()
+    * In rest foloseste materialul `default`
+* Un exemplu simplu (ce nu merge cu fisirele folosite mai sus) gasiti [aici](https://github.com/vladotrocol/radwiki/wiki/Exemplu-de-.map)
+* Si aici:
+      default ;
+      white (Object "Cube");
+      black (Object "Plane");
+      glass (Material "Translucent_Glass_Blue")
+
+* In traducere:
+
+    * Toate poligoanele din obiectul `Plane` primesc materialul black:
+        black polygon Plane.1
+        0
+        0
+        12
+             -6.083834                  0           6.083834
+              6.083834                  0           6.083834
+              6.083834                  0          -6.083834
+             -6.083834                  0          -6.083834
+
+
+
 
 #### Pipeline-ul gandit de mine
 
