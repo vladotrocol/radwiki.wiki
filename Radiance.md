@@ -258,10 +258,10 @@ test.map:
 * Falsecolor
 
 * Radiance
-    * Cantitatea de lumina **emisa** de scena
+    * Cantitatea de lumina **emisa** de scena : [docs](http://en.wikipedia.org/wiki/Radiance)
 
 * Irradiance
-    * Cantitatea de lumina **primita** de scena
+    * Cantitatea de lumina **primita** de scena : [docs](http://en.wikipedia.org/wiki/Irradiance)
 
 * `falsecolor.pl` e un script perl inclus in pachetul radiance si pentru a-l rula in command prompt trebuie instalat perl de [aici](http://padre.perlide.org/download.html) sau alte surse.
 
