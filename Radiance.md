@@ -33,6 +33,8 @@
 * [Falsecolor](https://github.com/vladotrocol/radwiki/wiki/Radiance#falsecolor)
     * [Definitii](https://github.com/vladotrocol/radwiki/wiki/Radiance#definitii)
     * [Falsecolor.pl](https://github.com/vladotrocol/radwiki/wiki/Radiance#falsecolorpl)
+        * [Input](https://github.com/vladotrocol/radwiki/wiki/Radiance#input)
+        * [Parametrii](https://github.com/vladotrocol/radwiki/wiki/Radiance#parametrii)
 
 
 ### Rezumat
