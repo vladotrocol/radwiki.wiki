@@ -253,9 +253,21 @@ test.map:
 
 ### Falsecolor
 
-    * `falsecolor.pl` e un script perl inclus in pachetul radiance si pentru a-l rula in command prompt trebuie instalat perl de [aici](http://padre.perlide.org/download.html) sau alte surse.
-    * Inputul pentru falsecolor poate fi o imagine hdr f
+#### Definitii
 
-#### Requirements
+* Falsecolor
+
+* Radiance
+    * Cantitatea de lumina _emisa_ de scena
+
+* Irradiance
+    * Cantitatea de lumina _primita_ de scena
+
+* `falsecolor.pl` e un script perl inclus in pachetul radiance si pentru a-l rula in command prompt trebuie instalat perl de [aici](http://padre.perlide.org/download.html) sau alte surse.
+
+* Inputul pentru falsecolor poate fi o imagine hdr in formatul standard `.hdr` sau un formatul specific motorului radiance `.pic`
+
+* De asemenea pot fi folosite doua imagini hdr una reprezentand scena randata 
+
 #### Generate LUX Map
 ####
