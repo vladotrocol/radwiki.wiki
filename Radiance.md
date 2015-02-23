@@ -188,6 +188,13 @@ Un exemplu de sursa de lumina ar fi:
 * Fisierul `.mtl` corespunzator [aici](https://github.com/vladotrocol/radwiki/wiki/Example-mtl-file)
 
 #### Generare de date meta pentru `.obj`
+
+* Executabilul `obj2rad` din pachetul radiance are rolul de a converti fisierele `.obj` in fisiere `.rad`
+* Unul din parametrii, mai exact `-n`, are rolul de a crea un fisier meta care descrie structura obj-ului.
+* Comanda executata este urmatoarea: `obj2rad -n test.obj > test_meta.rad
+* Informatiile din fisierul meta pot fi mai apoi folosita ca indrumator pentru a genera fisierul de mapare a materialelor.
+* Exemplu de fisier meta generap pe obj-ul meu [aici]()
+ 
 #### Convertirea in `.rad`
 #### Maparea materialelor
 #### Pipeline-ul gandit de mine
