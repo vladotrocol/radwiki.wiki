@@ -201,6 +201,13 @@ Un exemplu de sursa de lumina ar fi:
     * `obj2rad test.obj > test.rad`
 
 #### Maparea materialelor
+
+* Din cate am inteles nu exista un mod automat de a transfera materialele din `.obj` in `.rad`. Parerea mea e ca acest fisier `.map` e folosit ca premiu de consolare.
+* Procesul e urmatorul:
+    * Pentru fiecare grup sau obiect adauga la campul de material (din `.rad`) numele ales de mine pentru toate poligoanele ce apartin acestui grup sau obiect.
+    * Pentru fiecare poligon care are materialul `x` in `.obj` inlocuieste campul materialului din poligonul respectiv din `.rad` cu materialul `y`.
+* Un exemplu simplu (ce nu merge cu fisirele folosite mai sus) gasiti [aici]()
+
 #### Pipeline-ul gandit de mine
 
 ### Falsecolor
