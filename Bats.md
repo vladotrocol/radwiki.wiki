@@ -1,10 +1,15 @@
 Comenzi bat utile:
 
 `@ECHO OFF` = fara output
+
 `PAUSE` = consola nu se inchide dupa executare
+
 `DEL` = sterge fisier
+
 `MKDIR` = director now
+
 `MOVE` = muta fisierul
+
 `CD` = schimba directorul
 
 Lux.bat:
