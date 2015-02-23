@@ -7,6 +7,7 @@
 
 * [.rad](https://github.com/vladotrocol/radwiki/wiki/Example-.rad-file)
 * [.vf](https://github.com/vladotrocol/radwiki/wiki/Camera-File)
+* [.mtl](https://github.com/vladotrocol/radwiki/wiki/Example-mtl-file)
 
 ### Cuprins
 
