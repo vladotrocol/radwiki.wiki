@@ -281,9 +281,9 @@ Toate poligoanele din obiectul `Cube` primesc materialul `white`:
 
 #### Definitii
 
-* _**Falsecolor**_ = algoritmul care generaza un **luminance map**
+* _**Falsecolor**_ = algoritmul care generaza un **luminance map** : [docs](http://radsite.lbl.gov/radiance/man_html/falsecolor.1.html)
 
-* _**Luminance**_ = cantitatea de lumina care **parcurge** (trece prin), este **emisa** sau **reflectata** de scena.
+* _**Luminance**_ = cantitatea de lumina care **parcurge** (trece prin), este **emisa** sau **reflectata** de scena : [docs](http://en.wikipedia.org/wiki/Luminance)
 
 * _**Radiance**_ = cantitatea de lumina **emisa** de scena : [docs](http://en.wikipedia.org/wiki/Radiance)
 
