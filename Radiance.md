@@ -278,3 +278,10 @@ test.map:
 `perl falsecolor.pl −i irrad.hdr −p rad.hdr > lux.hdr`
 
 ##### Parametrii
+
+* `-l Lux` = schimba **textul**(din cate inteleg eu) de la legenda din `cd/mp` in `Lux`
+* `-log 2` =  schimba tipul de procesare a valorilor din _liniar_ in _logaritmic_
+* `-s 200` = schimba scara de la 1 la 200
+* `-m 20` = inmulteste valorile cu 20 (pentru a se potivi la scara) 
+* `-cl` = in loct de luminance map se folosesc niste _contour lines_ 
+* `-n` = schimba numarul de contururi
