@@ -191,7 +191,7 @@ Un exemplu de sursa de lumina ar fi:
 
 * Executabilul `obj2rad` din pachetul radiance are rolul de a converti fisierele `.obj` in fisiere `.rad`
 * Unul din parametrii, mai exact `-n`, are rolul de a crea un fisier meta care descrie structura obj-ului.
-* Comanda executata este urmatoarea: `obj2rad -n test.obj > test_meta.rad
+* Comanda executata este urmatoarea: `obj2rad -n test.obj > test_meta.rad`
 * Informatiile din fisierul meta pot fi mai apoi folosita ca indrumator pentru a genera fisierul de mapare a materialelor.
 * Exemplu de fisier meta generap pe obj-ul meu [aici](https://github.com/vladotrocol/radwiki/wiki/Exemplu-de-Obj-Meta)
  
@@ -207,6 +207,10 @@ Un exemplu de sursa de lumina ar fi:
     * Pentru fiecare grup sau obiect adauga la campul de material (din `.rad`) numele ales de mine pentru toate poligoanele ce apartin acestui grup sau obiect.
     * Pentru fiecare poligon care are materialul `x` in `.obj` inlocuieste campul materialului din poligonul respectiv din `.rad` cu materialul `y`.
     * In rest foloseste materialul `default`
+* Comanda pentru folosirea fisierului `.map`:
+
+    `obj2rad -m test_map.map test.obj > test.rad`
+
 * Un exemplu simplu (ce nu merge cu fisirele folosite mai sus) gasiti [aici](https://github.com/vladotrocol/radwiki/wiki/Exemplu-de-.map)
 
 * Si aici:
@@ -222,7 +226,7 @@ test.map:
 
     * Toate poligoanele din obiectul `Plane` primesc materialul black:
 
-test.rad:
+`test.rad:`
 
         black polygon Plane.1
         0
@@ -237,7 +241,7 @@ test.rad:
 
     * Toate poligoanele din obiectul `Cube` primesc materialul `white`:
 
-test.rad:
+`test.rad:`
 
     white polygon Cube.2
     0
@@ -246,9 +250,6 @@ test.rad:
           -0.63092          -0.226328           0.592326
          -0.537873          -0.057997           1.154378
          -1.052088            -0.0646           0.954513
-
-
-#### Pipeline-ul gandit de mine
 
 ### Falsecolor
 
