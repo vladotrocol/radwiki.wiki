@@ -30,7 +30,7 @@
 
 * Pe noi ne intereseaza doar butonul de export iar pe celelalte le putem sterge sau comenta.
 
-* Vom schimba numai titlus si imaginea:
+Vom schimba numai titlul si imaginea:
  
     create_button(@tb,
           "Sefaira",               
