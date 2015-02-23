@@ -255,9 +255,7 @@ test.map:
 
 #### Definitii
 
-* Falsecolor
-
-Algoritmul care generaza un **luminance map**
+* _**Falsecolor**_ = algoritmul care generaza un **luminance map**
 
 * _**Luminance**_ = cantitatea de lumina care **parcurge** (trece prin), este **emisa** sau **reflectata** de scena.
 
